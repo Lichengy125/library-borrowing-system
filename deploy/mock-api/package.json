@@ -1,0 +1,15 @@
+{
+  "name": "library-borrowing-mock-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render-hosted json-server API for the library borrowing system",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}

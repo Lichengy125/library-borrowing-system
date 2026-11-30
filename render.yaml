@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: library-borrowing-mock-api
+    runtime: node
+    plan: free
+    rootDir: deploy/mock-api
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22

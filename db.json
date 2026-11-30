@@ -1,0 +1,176 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "name": "图书管理员",
+      "role": "admin",
+      "studentNo": "A0001",
+      "phone": "13800000001"
+    },
+    {
+      "id": 2,
+      "username": "reader",
+      "password": "123456",
+      "name": "林晓",
+      "role": "reader",
+      "studentNo": "20260001",
+      "phone": "13800000002"
+    },
+    {
+      "id": 3,
+      "username": "lihua",
+      "password": "123456",
+      "name": "陈雨",
+      "role": "reader",
+      "studentNo": "20260002",
+      "phone": "13800000003"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "name": "三体",
+      "author": "刘慈欣",
+      "category": "科幻文学",
+      "publisher": "重庆出版社",
+      "isbn": "9787536692930",
+      "totalStock": 6,
+      "stock": 4,
+      "cover": "",
+      "description": "地球文明与三体文明相遇后展开的宏大科幻故事，适合作为课程项目的热门借阅样本。"
+    },
+    {
+      "id": 2,
+      "name": "活着",
+      "author": "余华",
+      "category": "中国文学",
+      "publisher": "作家出版社",
+      "isbn": "9787506365437",
+      "totalStock": 5,
+      "stock": 4,
+      "cover": "",
+      "description": "通过普通人的生命经历展现时代变迁与个体韧性。"
+    },
+    {
+      "id": 3,
+      "name": "JavaScript高级程序设计",
+      "author": "马特·弗里斯比",
+      "category": "计算机技术",
+      "publisher": "人民邮电出版社",
+      "isbn": "9787115545381",
+      "totalStock": 4,
+      "stock": 4,
+      "cover": "",
+      "description": "系统讲解 JavaScript 语言核心、DOM、异步编程与现代前端开发基础。"
+    },
+    {
+      "id": 4,
+      "name": "Vue.js设计与实现",
+      "author": "霍春阳",
+      "category": "计算机技术",
+      "publisher": "人民邮电出版社",
+      "isbn": "9787115583864",
+      "totalStock": 3,
+      "stock": 3,
+      "cover": "",
+      "description": "从设计原理出发解释 Vue.js 的响应式系统、渲染器与组件机制。"
+    },
+    {
+      "id": 5,
+      "name": "数据库系统概论",
+      "author": "王珊、萨师煊",
+      "category": "计算机技术",
+      "publisher": "高等教育出版社",
+      "isbn": "9787040406641",
+      "totalStock": 4,
+      "stock": 4,
+      "cover": "",
+      "description": "介绍关系数据库基础、SQL、数据库设计与事务处理。"
+    },
+    {
+      "id": 6,
+      "name": "人类简史",
+      "author": "尤瓦尔·赫拉利",
+      "category": "历史人文",
+      "publisher": "中信出版社",
+      "isbn": "9787508647357",
+      "totalStock": 3,
+      "stock": 2,
+      "cover": "",
+      "description": "从认知革命、农业革命到科技革命梳理人类社会的演进。"
+    },
+    {
+      "id": 7,
+      "name": "乡土中国",
+      "author": "费孝通",
+      "category": "社会科学",
+      "publisher": "北京大学出版社",
+      "isbn": "9787301174821",
+      "totalStock": 5,
+      "stock": 5,
+      "cover": "",
+      "description": "以本土社会经验解释中国基层社会结构与文化特征。"
+    },
+    {
+      "id": 8,
+      "name": "中国通史",
+      "author": "吕思勉",
+      "category": "历史人文",
+      "publisher": "中华书局",
+      "isbn": "9787101105032",
+      "totalStock": 3,
+      "stock": 3,
+      "cover": "",
+      "description": "以清晰线索概述中国历史发展脉络与重要制度变迁。"
+    }
+  ],
+  "borrowRecords": [
+    {
+      "id": 1,
+      "userId": 2,
+      "bookId": 1,
+      "borrowDate": "2026-11-05",
+      "dueDate": "2026-12-05",
+      "returnDate": "",
+      "status": "borrowing"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "bookId": 1,
+      "borrowDate": "2026-11-08",
+      "dueDate": "2026-12-08",
+      "returnDate": "",
+      "status": "borrowing"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "bookId": 2,
+      "borrowDate": "2026-11-01",
+      "dueDate": "2026-12-01",
+      "returnDate": "",
+      "status": "borrowing"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "bookId": 6,
+      "borrowDate": "2026-10-02",
+      "dueDate": "2026-11-01",
+      "returnDate": "",
+      "status": "borrowing"
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "bookId": 3,
+      "borrowDate": "2026-09-10",
+      "dueDate": "2026-10-10",
+      "returnDate": "2026-10-08",
+      "status": "returned"
+    }
+  ]
+}
